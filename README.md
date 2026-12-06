@@ -8,7 +8,6 @@ matplotlib
 seaborn
 scikit-learn
 xgboost
-joblib
 notebook
 
 ## Instructions for Running the Code
