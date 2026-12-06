@@ -1,6 +1,16 @@
 # HIGGS-Classification
 Classification of signal and background events in simulated high-energy particle collisions.
 
+## Required Libraries
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+xgboost
+joblib
+notebook
+
 ## Instructions for Running the Code
 1. Clone/download this repository.
 2. Download `HIGGS.csv.gz` from the UCI Machine Learning Repository.
